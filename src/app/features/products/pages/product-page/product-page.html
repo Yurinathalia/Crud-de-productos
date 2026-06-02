@@ -1,0 +1,23 @@
+<div class="page">
+  <header class="page__header">
+    <h1 class="page__title">Crud de <span>Productos</span></h1>
+  </header>
+
+  <div class="page__content">
+    <section class="page__list">
+      <app-product-list
+        [products]="products"
+        (delete)="onDelete($event)"
+        (edit)="onEdit($event)">
+      </app-product-list>
+    </section>
+
+    <section class="page__form">
+      <app-product-form
+        [productToEdit]="productToEdit"
+        (create)="onCreate($event)"
+        (update)="onUpdate($event)">
+      </app-product-form>
+    </section>
+  </div>
+</div>

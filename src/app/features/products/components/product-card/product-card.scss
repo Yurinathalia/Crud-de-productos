@@ -1,0 +1,59 @@
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  background: #a5c7f6;
+  border: 1px solid #acacff;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    border-color: #6c63ff;
+    background: #d0d0ff;
+    transform: translateX(4px);
+  }
+
+  &__info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex: 1;
+  }
+
+  &__name {
+    font-family: 'Courier New', monospace;
+    font-size: 0.95rem;
+    color: #e0e0ff;
+    font-weight: 600;
+  }
+
+  &__price {
+    font-size: 0.9rem;
+    color: #6c63ff;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+  }
+
+  &__delete {
+    background: transparent;
+    border: 1px solid #ff4757;
+    color: #ff4757;
+    width: 30px;
+    height: 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.15s ease;
+    flex-shrink: 0;
+
+    &:hover {
+      background: #ff4757;
+      color: hsl(0, 0%, 100%);
+    }
+  }
+}

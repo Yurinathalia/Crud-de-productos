@@ -1,0 +1,9 @@
+<div class="card" (click)="onEdit()">
+  <div class="card__info">
+    <span class="card__name">{{ product.nombre }}</span>
+    <span class="card__price">${{ product.precio | number:'1.0-0' }}</span>
+  </div>
+  <button class="card__delete" (click)="onDelete(); $event.stopPropagation()" title="Eliminar">
+    ✕
+  </button>
+</div>

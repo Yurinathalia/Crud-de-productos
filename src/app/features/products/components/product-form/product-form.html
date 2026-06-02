@@ -1,0 +1,39 @@
+<div class="form">
+  <h2 class="form__title">{{ isEditing ? 'Editar producto' : 'Nuevo producto' }}</h2>
+
+  <div class="form__field">
+    <label class="form__label" for="nombre">Nombre</label>
+    <input
+      id="nombre"
+      class="form__input"
+      type="text"
+      [(ngModel)]="nombre"
+    />
+  </div>
+
+  <div class="form__field">
+    <label class="form__label" for="precio">Precio</label>
+    <input
+      id="precio"
+      class="form__input"
+      type="number"
+      [(ngModel)]="precio"
+      min="1"
+    />
+  </div>
+
+  <div class="form__actions">
+    <button
+      class="form__btn form__btn--cancel"
+      *ngIf="isEditing"
+      (click)="resetForm()">
+      Cancelar
+    </button>
+    <button
+      class="form__btn form__btn--submit"
+      [disabled]="!isFormValid"
+      (click)="onSubmit()">
+      {{ isEditing ? 'Actualizar' : 'Crear' }}
+    </button>
+  </div>
+</div>

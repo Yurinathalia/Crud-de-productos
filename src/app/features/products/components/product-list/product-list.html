@@ -1,0 +1,15 @@
+<div class="list">
+  <div class="list__empty" *ngIf="products.length === 0">
+    <div class="list__empty-icon">!</div>
+    <p class="list__empty-text">No hay productos para mostrar</p>
+  </div>
+
+  <div class="list__items" *ngIf="products.length > 0">
+    <app-product-card
+      *ngFor="let product of products"
+      [product] = "product"
+      (delete)="onDelete($event)"
+      (edit)="onEdit($event)">
+    </app-product-card>
+  </div>
+</div>

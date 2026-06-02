@@ -1,0 +1,99 @@
+.form {
+  background: #c0c0ff;
+  border: 1px solid #bdbdfa;
+  border-radius: 16px;
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  &__title {
+    font-family: 'Courier New', monospace;
+    font-size: 1.1rem;
+    color: #8383fe;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin: 0;
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  &__label {
+    font-family: 'Courier New', monospace;
+    font-size: 0.8rem;
+    color: #7070aa;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  &__input {
+    background: #b4b4ff;
+    border: 1px solid #6e6ec1;
+    border-radius: 8px;
+    padding: 12px 16px;
+    color: #000000;
+    font-size: 0.95rem;
+    font-family: 'Courier New', monospace;
+    outline: none;
+    transition: border-color 0.2s ease;
+
+    &::placeholder {
+      color: #3a3a5a;
+    }
+
+    &:focus {
+      border-color: #6c63ff;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 4px;
+  }
+
+  &__btn {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: none;
+
+    &--submit {
+      background: #6c63ff;
+      color: #77a2ff;
+
+      &:hover:not(:disabled) {
+        background: #7c73ff;
+        transform: translateY(-1px);
+      }
+
+      &:disabled {
+        background: #8383f9;
+        color: #555577;
+        cursor: not-allowed;
+      }
+    }
+
+    &--cancel {
+      background: transparent;
+      border: 1px solid #555577;
+      color: #555577;
+
+      &:hover {
+        border-color: #ff4757;
+        color: #ff4757;
+      }
+    }
+  }
+}
